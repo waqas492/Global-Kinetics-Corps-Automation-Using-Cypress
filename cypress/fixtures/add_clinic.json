@@ -1,0 +1,18 @@
+{
+    "Australia": {
+      "regionIndex": 3,
+      "clinicName": "Sydney Health Clinic",
+      "address": "123 Sydney Road"
+    },
+    "Asia": {
+      "regionIndex": 2,
+      "clinicName": "Tokyo Health Clinic",
+      "address": "456 Tokyo Street"
+    },
+    "EU": {
+      "regionIndex": 4,
+      "clinicName": "Berlin Health Clinic",
+      "address": "789 Berlin Lane"
+    }
+  }
+  
